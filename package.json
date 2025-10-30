@@ -1,5 +1,5 @@
 {
-  "name": "auto-mobile",
+  "name": "@iflow-mcp/auto-mobile",
   "version": "0.0.5",
   "description": "Mobile device interaction automation via MCP",
   "scripts": {
